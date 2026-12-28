@@ -1,0 +1,60 @@
+{
+  "manifestVersion": 1,
+  "type": "code",
+  "id": "onewindow.project-switcher",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "1.4.0",
+  "license": "MIT",
+  "winc": ">=0.4.0",
+  "permissions": [
+    "projects",
+    {
+      "kind": "process",
+      "command": "node",
+      "args": [
+        "${plugin:dir}/main.cjs"
+      ]
+    },
+    {
+      "kind": "file",
+      "scope": "all"
+    }
+  ],
+  "main": {
+    "command": "node '${plugin:dir}/main.cjs'",
+    "files": [
+      "projects.cjs",
+      "views.cjs",
+      "up.svg",
+      "down.svg",
+      "first.svg",
+      "trash.svg",
+      "cancel.svg",
+      "i18n.cjs",
+      "back.svg",
+      "picture.svg",
+      "window.svg",
+      "here.svg"
+    ]
+  },
+  "contributes": {
+    "pages": [
+      {
+        "id": "quick",
+        "title": "%quick%",
+        "where": "section"
+      },
+      {
+        "id": "projects",
+        "title": "%projects%",
+        "where": "sidebar",
+        "icon": "winc:layers"
+      }
+    ]
+  },
+  "platforms": [
+    "macos",
+    "linux"
+  ]
+}

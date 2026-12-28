@@ -1,0 +1,16 @@
+{
+  "name": "winc-project-switcher",
+  "version": "1.4.0",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "check": "cd plugins/project-switcher && node --check main.cjs && node --check projects.cjs && node --check views.cjs && node --check i18n.cjs",
+    "deploy": "node scripts/deploy.cjs",
+    "build:binary": "bash scripts/build-binary.sh",
+    "release:manifest": "node scripts/release.cjs"
+  }
+}
