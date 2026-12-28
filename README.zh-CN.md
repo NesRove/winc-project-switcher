@@ -11,9 +11,13 @@
 
 ## 安装
 
-需要 Winc 0.4.0+ 和 Node.js 18+。
+支持 Winc 0.4.0+，适用于 macOS 和 Linux（arm64、x64）。
 
-在「设置 → 插件 → 添加插件」中，通过本仓库的 Git 地址、[插件目录](plugins/project-switcher/) 或插件 ZIP 包安装，然后启用「项目切换器」。
+[下载 project-switcher.zip](https://github.com/wave52/winc-project-switcher/releases/latest/download/project-switcher.zip)，在「设置 → 插件 → 添加插件」中选择该 ZIP，启用「项目切换器」。Winc 会下载对应平台的程序。
+
+[使用与权限说明](plugins/project-switcher/README.zh-CN.md) · [发布指南](docs/PUBLISHING.md)
+
+如需跟随默认分支更新，选择「从 Git 地址安装」并输入 `https://github.com/wave52/winc-project-switcher.git`。
 
 <details>
 <summary>开发</summary>
@@ -21,7 +25,7 @@
 ```sh
 npm run check
 npm test
-winc plugin pack plugins/project-switcher -o project-switcher.zip
+npm run deploy
 ```
 
 </details>

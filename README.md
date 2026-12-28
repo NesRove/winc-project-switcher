@@ -11,9 +11,13 @@ Switch between projects in a single [Winc](https://github.com/DEEIX-AI/Winc) win
 
 ## Install
 
-Requires Winc 0.4.0+ and Node.js 18+.
+Supports Winc 0.4.0+ on macOS and Linux (arm64 and x64).
 
-In **Settings → Plugins → Add Plugin**, use this repository’s Git URL, the [plugin folder](plugins/project-switcher/), or a plugin ZIP. Enable **Project Switcher**.
+[Download project-switcher.zip](https://github.com/wave52/winc-project-switcher/releases/latest/download/project-switcher.zip). In **Settings → Plugins → Add Plugin**, select the ZIP and enable **Project Switcher**. Winc downloads the matching executable.
+
+[Usage and permissions](plugins/project-switcher/README.md) · [Publishing](docs/PUBLISHING.md)
+
+For updates from the default branch, choose **Install from Git URL** and enter `https://github.com/wave52/winc-project-switcher.git`.
 
 <details>
 <summary>Development</summary>
@@ -21,7 +25,7 @@ In **Settings → Plugins → Add Plugin**, use this repository’s Git URL, the
 ```sh
 npm run check
 npm test
-winc plugin pack plugins/project-switcher -o project-switcher.zip
+npm run deploy
 ```
 
 </details>

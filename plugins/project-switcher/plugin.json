@@ -11,10 +11,7 @@
     "projects",
     {
       "kind": "process",
-      "command": "node",
-      "args": [
-        "${plugin:dir}/main.cjs"
-      ]
+      "command": "${plugin:dir}/.winc-bin/project-switcher"
     },
     {
       "kind": "file",
@@ -22,8 +19,9 @@
     }
   ],
   "main": {
-    "command": "node '${plugin:dir}/main.cjs'",
+    "command": "${plugin:dir}/.winc-bin/project-switcher",
     "files": [
+      "main.cjs",
       "projects.cjs",
       "views.cjs",
       "up.svg",
@@ -36,7 +34,29 @@
       "picture.svg",
       "window.svg",
       "here.svg"
-    ]
+    ],
+    "binaries": {
+      "macos-arm64": {
+        "url": "https://github.com/wave52/winc-project-switcher/releases/download/v1.4.0/project-switcher-macos-arm64.zip",
+        "sha256": "04bc81717396af9ea9c79f91cd8837cb215b50c9a79a129abe9c4fd90dd395f2",
+        "size": 68649529
+      },
+      "macos-x64": {
+        "url": "https://github.com/wave52/winc-project-switcher/releases/download/v1.4.0/project-switcher-macos-x64.zip",
+        "sha256": "b8d6163e39ca73314056eaf19bb1651296c6f0149f6ccf605c6c44be173c8389",
+        "size": 72712753
+      },
+      "linux-arm64": {
+        "url": "https://github.com/wave52/winc-project-switcher/releases/download/v1.4.0/project-switcher-linux-arm64.zip",
+        "sha256": "9680ecb5f9688bbebf9a35ef81e54d1dd3ad65c054847043077b9530ceea02a3",
+        "size": 76268135
+      },
+      "linux-x64": {
+        "url": "https://github.com/wave52/winc-project-switcher/releases/download/v1.4.0/project-switcher-linux-x64.zip",
+        "sha256": "15c463db19709b2746170904127c529e5a6f8a153a87fb5d9df199f7e4ac624c",
+        "size": 79832681
+      }
+    }
   },
   "contributes": {
     "pages": [
